@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#07111f"/>
+    <stop offset="0.55" stop-color="#0b1a30"/>
+    <stop offset="1" stop-color="#151a37"/>
+  </linearGradient>
+  <radialGradient id="glow1" cx="82%" cy="38%" r="42%">
+    <stop offset="0" stop-color="#38bdf8" stop-opacity="0.34"/>
+    <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="96%" cy="4%" r="34%">
+    <stop offset="0" stop-color="#f472b6" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow3" cx="70%" cy="100%" r="38%">
+    <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="nameGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffffff"/>
+    <stop offset="1" stop-color="#bae6fd"/>
+  </linearGradient>
+  <linearGradient id="helixGrad" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7dd3fc"/>
+    <stop offset="0.5" stop-color="#a78bfa"/>
+    <stop offset="1" stop-color="#f472b6"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#38bdf8"/>
+    <stop offset="0.5" stop-color="#a78bfa"/>
+    <stop offset="1" stop-color="#f472b6"/>
+  </linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.055"/>
+  </pattern>
+</defs>
+<rect width="1280" height="300" fill="url(#bg)"/>
+<rect width="1280" height="300" fill="url(#dots)"/>
+<rect width="1280" height="300" fill="url(#glow1)"/>
+<rect width="1280" height="300" fill="url(#glow2)"/>
+<rect width="1280" height="300" fill="url(#glow3)"/>
+<circle cx="921.9" cy="45.3" r="0.7" fill="#93c5fd" fill-opacity="0.10"/>
+<circle cx="1027.9" cy="109.7" r="0.7" fill="#93c5fd" fill-opacity="0.30"/>
+<circle cx="867.3" cy="25.8" r="1.4" fill="#93c5fd" fill-opacity="0.10"/>
+<circle cx="805.4" cy="127.4" r="0.7" fill="#93c5fd" fill-opacity="0.31"/>
+<circle cx="1075.3" cy="174.9" r="0.7" fill="#93c5fd" fill-opacity="0.22"/>
+<circle cx="958.3" cy="292.9" r="0.7" fill="#93c5fd" fill-opacity="0.21"/>
+<circle cx="826.6" cy="125.7" r="0.7" fill="#93c5fd" fill-opacity="0.22"/>
+<circle cx="1040.1" cy="204.6" r="0.7" fill="#93c5fd" fill-opacity="0.22"/>
+<circle cx="1079.5" cy="111.7" r="0.7" fill="#93c5fd" fill-opacity="0.22"/>
+<circle cx="1069.5" cy="148.9" r="1.4" fill="#93c5fd" fill-opacity="0.27"/>
+<circle cx="992.8" cy="277.0" r="1.1" fill="#93c5fd" fill-opacity="0.15"/>
+<circle cx="1157.2" cy="209.7" r="0.9" fill="#93c5fd" fill-opacity="0.10"/>
+<circle cx="910.1" cy="148.5" r="1.1" fill="#93c5fd" fill-opacity="0.26"/>
+<circle cx="904.0" cy="294.1" r="0.7" fill="#93c5fd" fill-opacity="0.20"/>
+<circle cx="842.5" cy="102.6" r="1.4" fill="#93c5fd" fill-opacity="0.18"/>
+<circle cx="1241.0" cy="23.3" r="1.1" fill="#93c5fd" fill-opacity="0.16"/>
+<circle cx="935.1" cy="149.0" r="1.4" fill="#93c5fd" fill-opacity="0.10"/>
+<circle cx="806.8" cy="81.0" r="0.7" fill="#93c5fd" fill-opacity="0.09"/>
+<circle cx="1110.7" cy="194.1" r="1.4" fill="#93c5fd" fill-opacity="0.15"/>
+<circle cx="952.9" cy="200.6" r="0.7" fill="#93c5fd" fill-opacity="0.31"/>
+<circle cx="937.7" cy="183.3" r="1.4" fill="#93c5fd" fill-opacity="0.09"/>
+<circle cx="1144.1" cy="38.8" r="0.9" fill="#93c5fd" fill-opacity="0.18"/>
+<circle cx="1218.4" cy="149.0" r="0.9" fill="#93c5fd" fill-opacity="0.19"/>
+<circle cx="1034.7" cy="265.0" r="1.4" fill="#93c5fd" fill-opacity="0.29"/>
+<circle cx="899.2" cy="124.6" r="1.1" fill="#93c5fd" fill-opacity="0.24"/>
+<circle cx="950.2" cy="69.2" r="0.7" fill="#93c5fd" fill-opacity="0.12"/>
+<circle cx="876.0" cy="70.0" r="1.4" fill="#93c5fd" fill-opacity="0.28"/>
+<circle cx="851.2" cy="84.6" r="0.9" fill="#93c5fd" fill-opacity="0.18"/>
+<circle cx="944.6" cy="169.9" r="0.9" fill="#93c5fd" fill-opacity="0.25"/>
+<circle cx="1017.7" cy="185.3" r="0.7" fill="#93c5fd" fill-opacity="0.19"/>
+<circle cx="1195.5" cy="285.6" r="1.4" fill="#93c5fd" fill-opacity="0.18"/>
+<circle cx="957.1" cy="144.5" r="1.4" fill="#93c5fd" fill-opacity="0.09"/>
+<circle cx="793.7" cy="62.6" r="0.9" fill="#93c5fd" fill-opacity="0.11"/>
+<circle cx="1060.4" cy="30.7" r="0.9" fill="#93c5fd" fill-opacity="0.21"/>
+<circle cx="1234.5" cy="184.1" r="0.7" fill="#93c5fd" fill-opacity="0.29"/>
+<circle cx="1067.0" cy="44.6" r="1.1" fill="#93c5fd" fill-opacity="0.31"/>
+<circle cx="1061.1" cy="142.2" r="0.7" fill="#93c5fd" fill-opacity="0.28"/>
+<circle cx="1256.6" cy="139.8" r="1.4" fill="#93c5fd" fill-opacity="0.15"/>
+<circle cx="832.1" cy="224.9" r="1.1" fill="#93c5fd" fill-opacity="0.19"/>
+<circle cx="1106.0" cy="154.9" r="0.9" fill="#93c5fd" fill-opacity="0.31"/>
+<circle cx="1024.1" cy="44.0" r="0.7" fill="#93c5fd" fill-opacity="0.26"/>
+<circle cx="909.0" cy="192.9" r="0.7" fill="#93c5fd" fill-opacity="0.25"/>
+<circle cx="890.6" cy="110.0" r="0.9" fill="#93c5fd" fill-opacity="0.17"/>
+<circle cx="871.4" cy="162.5" r="1.1" fill="#93c5fd" fill-opacity="0.23"/>
+<circle cx="1066.6" cy="236.5" r="0.9" fill="#93c5fd" fill-opacity="0.27"/>
+<circle cx="1169.2" cy="222.0" r="0.9" fill="#93c5fd" fill-opacity="0.13"/>
+<circle cx="1006.4" cy="219.3" r="0.7" fill="#93c5fd" fill-opacity="0.27"/>
+<circle cx="996.1" cy="58.1" r="1.1" fill="#93c5fd" fill-opacity="0.19"/>
+<circle cx="1228.5" cy="296.4" r="1.1" fill="#93c5fd" fill-opacity="0.10"/>
+<circle cx="811.1" cy="141.0" r="1.1" fill="#93c5fd" fill-opacity="0.13"/>
+<circle cx="1072.0" cy="270.1" r="0.7" fill="#93c5fd" fill-opacity="0.20"/>
+<circle cx="1086.5" cy="239.9" r="0.7" fill="#93c5fd" fill-opacity="0.28"/>
+<circle cx="820.0" cy="116.6" r="0.9" fill="#93c5fd" fill-opacity="0.19"/>
+<circle cx="849.3" cy="236.7" r="1.1" fill="#93c5fd" fill-opacity="0.10"/>
+<circle cx="1233.1" cy="216.5" r="1.4" fill="#93c5fd" fill-opacity="0.18"/>
+<g filter="url(#blur)" opacity="0.55">
+  <path d="M 1010.0 28.0 L 1014.4 30.0 L 1018.7 32.0 L 1022.9 34.0 L 1027.1 36.0 L 1031.2 38.0 L 1035.1 40.0 L 1038.8 42.0 L 1042.3 44.0 L 1045.6 46.0 L 1048.6 48.0 L 1051.4 50.0 L 1053.9 52.0 L 1056.1 54.0 L 1057.9 56.0 L 1059.5 58.0 L 1060.6 60.0 L 1061.4 62.0 L 1061.9 64.0 L 1062.0 66.0 L 1061.7 68.0 L 1061.1 70.0 L 1060.1 72.0 L 1058.7 74.0 L 1057.1 76.0 L 1055.0 78.0 L 1052.7 80.0 L 1050.1 82.0 L 1047.2 84.0 L 1044.0 86.0 L 1040.6 88.0 L 1036.9 90.0 L 1033.1 92.0 L 1029.1 94.0 L 1025.0 96.0 L 1020.8 98.0 L 1016.5 100.0 L 1012.2 102.0 L 1007.8 104.0 L 1003.5 106.0 L 999.2 108.0 L 995.0 110.0 L 990.9 112.0 L 986.9 114.0 L 983.1 116.0 L 979.4 118.0 L 976.0 120.0 L 972.8 122.0 L 969.9 124.0 L 967.3 126.0 L 965.0 128.0 L 962.9 130.0 L 961.3 132.0 L 959.9 134.0 L 958.9 136.0 L 958.3 138.0 L 958.0 140.0 L 958.1 142.0 L 958.6 144.0 L 959.4 146.0 L 960.5 148.0 L 962.1 150.0 L 963.9 152.0 L 966.1 154.0 L 968.6 156.0 L 971.4 158.0 L 974.4 160.0 L 977.7 162.0 L 981.2 164.0 L 984.9 166.0 L 988.8 168.0 L 992.9 170.0 L 997.1 172.0 L 1001.3 174.0 L 1005.6 176.0 L 1010.0 178.0 L 1014.4 180.0 L 1018.7 182.0 L 1022.9 184.0 L 1027.1 186.0 L 1031.2 188.0 L 1035.1 190.0 L 1038.8 192.0 L 1042.3 194.0 L 1045.6 196.0 L 1048.6 198.0 L 1051.4 200.0 L 1053.9 202.0 L 1056.1 204.0 L 1057.9 206.0 L 1059.5 208.0 L 1060.6 210.0 L 1061.4 212.0 L 1061.9 214.0 L 1062.0 216.0 L 1061.7 218.0 L 1061.1 220.0 L 1060.1 222.0 L 1058.7 224.0 L 1057.1 226.0 L 1055.0 228.0 L 1052.7 230.0 L 1050.1 232.0 L 1047.2 234.0 L 1044.0 236.0 L 1040.6 238.0 L 1036.9 240.0 L 1033.1 242.0 L 1029.1 244.0 L 1025.0 246.0 L 1020.8 248.0 L 1016.5 250.0 L 1012.2 252.0 L 1007.8 254.0 L 1003.5 256.0 L 999.2 258.0 L 995.0 260.0 L 990.9 262.0 L 986.9 264.0 L 983.1 266.0 L 979.4 268.0" fill="none" stroke="#38bdf8" stroke-width="9" stroke-linecap="round"/>
+  <path d="M 1010.0 28.0 L 1005.6 30.0 L 1001.3 32.0 L 997.1 34.0 L 992.9 36.0 L 988.8 38.0 L 984.9 40.0 L 981.2 42.0 L 977.7 44.0 L 974.4 46.0 L 971.4 48.0 L 968.6 50.0 L 966.1 52.0 L 963.9 54.0 L 962.1 56.0 L 960.5 58.0 L 959.4 60.0 L 958.6 62.0 L 958.1 64.0 L 958.0 66.0 L 958.3 68.0 L 958.9 70.0 L 959.9 72.0 L 961.3 74.0 L 962.9 76.0 L 965.0 78.0 L 967.3 80.0 L 969.9 82.0 L 972.8 84.0 L 976.0 86.0 L 979.4 88.0 L 983.1 90.0 L 986.9 92.0 L 990.9 94.0 L 995.0 96.0 L 999.2 98.0 L 1003.5 100.0 L 1007.8 102.0 L 1012.2 104.0 L 1016.5 106.0 L 1020.8 108.0 L 1025.0 110.0 L 1029.1 112.0 L 1033.1 114.0 L 1036.9 116.0 L 1040.6 118.0 L 1044.0 120.0 L 1047.2 122.0 L 1050.1 124.0 L 1052.7 126.0 L 1055.0 128.0 L 1057.1 130.0 L 1058.7 132.0 L 1060.1 134.0 L 1061.1 136.0 L 1061.7 138.0 L 1062.0 140.0 L 1061.9 142.0 L 1061.4 144.0 L 1060.6 146.0 L 1059.5 148.0 L 1057.9 150.0 L 1056.1 152.0 L 1053.9 154.0 L 1051.4 156.0 L 1048.6 158.0 L 1045.6 160.0 L 1042.3 162.0 L 1038.8 164.0 L 1035.1 166.0 L 1031.2 168.0 L 1027.1 170.0 L 1022.9 172.0 L 1018.7 174.0 L 1014.4 176.0 L 1010.0 178.0 L 1005.6 180.0 L 1001.3 182.0 L 997.1 184.0 L 992.9 186.0 L 988.8 188.0 L 984.9 190.0 L 981.2 192.0 L 977.7 194.0 L 974.4 196.0 L 971.4 198.0 L 968.6 200.0 L 966.1 202.0 L 963.9 204.0 L 962.1 206.0 L 960.5 208.0 L 959.4 210.0 L 958.6 212.0 L 958.1 214.0 L 958.0 216.0 L 958.3 218.0 L 958.9 220.0 L 959.9 222.0 L 961.3 224.0 L 962.9 226.0 L 965.0 228.0 L 967.3 230.0 L 969.9 232.0 L 972.8 234.0 L 976.0 236.0 L 979.4 238.0 L 983.1 240.0 L 986.9 242.0 L 990.9 244.0 L 995.0 246.0 L 999.2 248.0 L 1003.5 250.0 L 1007.8 252.0 L 1012.2 254.0 L 1016.5 256.0 L 1020.8 258.0 L 1025.0 260.0 L 1029.1 262.0 L 1033.1 264.0 L 1036.9 266.0 L 1040.6 268.0" fill="none" stroke="#c084fc" stroke-width="9" stroke-linecap="round"/>
+</g>
+<line x1="1027.1" y1="36" x2="992.9" y2="36" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="1027.1" cy="36" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="992.9" cy="36" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="1052.7" y1="51" x2="967.3" y2="51" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="1052.7" cy="51" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="967.3" cy="51" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="1062.0" y1="66" x2="958.0" y2="66" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="1062.0" cy="66" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="958.0" cy="66" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="1051.4" y1="81" x2="968.6" y2="81" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="1051.4" cy="81" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="968.6" cy="81" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="1025.0" y1="96" x2="995.0" y2="96" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="1025.0" cy="96" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="995.0" cy="96" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="992.9" y1="111" x2="1027.1" y2="111" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="992.9" cy="111" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="1027.1" cy="111" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="967.3" y1="126" x2="1052.7" y2="126" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="967.3" cy="126" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="1052.7" cy="126" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="958.0" y1="141" x2="1062.0" y2="141" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="958.0" cy="141" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="1062.0" cy="141" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="968.6" y1="156" x2="1051.4" y2="156" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="968.6" cy="156" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="1051.4" cy="156" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="995.0" y1="171" x2="1025.0" y2="171" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="995.0" cy="171" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="1025.0" cy="171" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="1027.1" y1="186" x2="992.9" y2="186" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="1027.1" cy="186" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="992.9" cy="186" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="1052.7" y1="201" x2="967.3" y2="201" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="1052.7" cy="201" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="967.3" cy="201" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="1062.0" y1="216" x2="958.0" y2="216" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="1062.0" cy="216" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="958.0" cy="216" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="1051.4" y1="231" x2="968.6" y2="231" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="1051.4" cy="231" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="968.6" cy="231" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="1025.0" y1="246" x2="995.0" y2="246" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="1025.0" cy="246" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="995.0" cy="246" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<line x1="992.9" y1="261" x2="1027.1" y2="261" stroke="#7dd3fc" stroke-opacity="0.28" stroke-width="1.4"/>
+<circle cx="992.9" cy="261" r="2.2" fill="#7dd3fc" fill-opacity="0.9"/>
+<circle cx="1027.1" cy="261" r="2.2" fill="#c084fc" fill-opacity="0.9"/>
+<path d="M 1010.0 28.0 L 1014.4 30.0 L 1018.7 32.0 L 1022.9 34.0 L 1027.1 36.0 L 1031.2 38.0 L 1035.1 40.0 L 1038.8 42.0 L 1042.3 44.0 L 1045.6 46.0 L 1048.6 48.0 L 1051.4 50.0 L 1053.9 52.0 L 1056.1 54.0 L 1057.9 56.0 L 1059.5 58.0 L 1060.6 60.0 L 1061.4 62.0 L 1061.9 64.0 L 1062.0 66.0 L 1061.7 68.0 L 1061.1 70.0 L 1060.1 72.0 L 1058.7 74.0 L 1057.1 76.0 L 1055.0 78.0 L 1052.7 80.0 L 1050.1 82.0 L 1047.2 84.0 L 1044.0 86.0 L 1040.6 88.0 L 1036.9 90.0 L 1033.1 92.0 L 1029.1 94.0 L 1025.0 96.0 L 1020.8 98.0 L 1016.5 100.0 L 1012.2 102.0 L 1007.8 104.0 L 1003.5 106.0 L 999.2 108.0 L 995.0 110.0 L 990.9 112.0 L 986.9 114.0 L 983.1 116.0 L 979.4 118.0 L 976.0 120.0 L 972.8 122.0 L 969.9 124.0 L 967.3 126.0 L 965.0 128.0 L 962.9 130.0 L 961.3 132.0 L 959.9 134.0 L 958.9 136.0 L 958.3 138.0 L 958.0 140.0 L 958.1 142.0 L 958.6 144.0 L 959.4 146.0 L 960.5 148.0 L 962.1 150.0 L 963.9 152.0 L 966.1 154.0 L 968.6 156.0 L 971.4 158.0 L 974.4 160.0 L 977.7 162.0 L 981.2 164.0 L 984.9 166.0 L 988.8 168.0 L 992.9 170.0 L 997.1 172.0 L 1001.3 174.0 L 1005.6 176.0 L 1010.0 178.0 L 1014.4 180.0 L 1018.7 182.0 L 1022.9 184.0 L 1027.1 186.0 L 1031.2 188.0 L 1035.1 190.0 L 1038.8 192.0 L 1042.3 194.0 L 1045.6 196.0 L 1048.6 198.0 L 1051.4 200.0 L 1053.9 202.0 L 1056.1 204.0 L 1057.9 206.0 L 1059.5 208.0 L 1060.6 210.0 L 1061.4 212.0 L 1061.9 214.0 L 1062.0 216.0 L 1061.7 218.0 L 1061.1 220.0 L 1060.1 222.0 L 1058.7 224.0 L 1057.1 226.0 L 1055.0 228.0 L 1052.7 230.0 L 1050.1 232.0 L 1047.2 234.0 L 1044.0 236.0 L 1040.6 238.0 L 1036.9 240.0 L 1033.1 242.0 L 1029.1 244.0 L 1025.0 246.0 L 1020.8 248.0 L 1016.5 250.0 L 1012.2 252.0 L 1007.8 254.0 L 1003.5 256.0 L 999.2 258.0 L 995.0 260.0 L 990.9 262.0 L 986.9 264.0 L 983.1 266.0 L 979.4 268.0" fill="none" stroke="url(#helixGrad)" stroke-width="4.2" stroke-linecap="round"/>
+<path d="M 1010.0 28.0 L 1005.6 30.0 L 1001.3 32.0 L 997.1 34.0 L 992.9 36.0 L 988.8 38.0 L 984.9 40.0 L 981.2 42.0 L 977.7 44.0 L 974.4 46.0 L 971.4 48.0 L 968.6 50.0 L 966.1 52.0 L 963.9 54.0 L 962.1 56.0 L 960.5 58.0 L 959.4 60.0 L 958.6 62.0 L 958.1 64.0 L 958.0 66.0 L 958.3 68.0 L 958.9 70.0 L 959.9 72.0 L 961.3 74.0 L 962.9 76.0 L 965.0 78.0 L 967.3 80.0 L 969.9 82.0 L 972.8 84.0 L 976.0 86.0 L 979.4 88.0 L 983.1 90.0 L 986.9 92.0 L 990.9 94.0 L 995.0 96.0 L 999.2 98.0 L 1003.5 100.0 L 1007.8 102.0 L 1012.2 104.0 L 1016.5 106.0 L 1020.8 108.0 L 1025.0 110.0 L 1029.1 112.0 L 1033.1 114.0 L 1036.9 116.0 L 1040.6 118.0 L 1044.0 120.0 L 1047.2 122.0 L 1050.1 124.0 L 1052.7 126.0 L 1055.0 128.0 L 1057.1 130.0 L 1058.7 132.0 L 1060.1 134.0 L 1061.1 136.0 L 1061.7 138.0 L 1062.0 140.0 L 1061.9 142.0 L 1061.4 144.0 L 1060.6 146.0 L 1059.5 148.0 L 1057.9 150.0 L 1056.1 152.0 L 1053.9 154.0 L 1051.4 156.0 L 1048.6 158.0 L 1045.6 160.0 L 1042.3 162.0 L 1038.8 164.0 L 1035.1 166.0 L 1031.2 168.0 L 1027.1 170.0 L 1022.9 172.0 L 1018.7 174.0 L 1014.4 176.0 L 1010.0 178.0 L 1005.6 180.0 L 1001.3 182.0 L 997.1 184.0 L 992.9 186.0 L 988.8 188.0 L 984.9 190.0 L 981.2 192.0 L 977.7 194.0 L 974.4 196.0 L 971.4 198.0 L 968.6 200.0 L 966.1 202.0 L 963.9 204.0 L 962.1 206.0 L 960.5 208.0 L 959.4 210.0 L 958.6 212.0 L 958.1 214.0 L 958.0 216.0 L 958.3 218.0 L 958.9 220.0 L 959.9 222.0 L 961.3 224.0 L 962.9 226.0 L 965.0 228.0 L 967.3 230.0 L 969.9 232.0 L 972.8 234.0 L 976.0 236.0 L 979.4 238.0 L 983.1 240.0 L 986.9 242.0 L 990.9 244.0 L 995.0 246.0 L 999.2 248.0 L 1003.5 250.0 L 1007.8 252.0 L 1012.2 254.0 L 1016.5 256.0 L 1020.8 258.0 L 1025.0 260.0 L 1029.1 262.0 L 1033.1 264.0 L 1036.9 266.0 L 1040.6 268.0" fill="none" stroke="url(#helixGrad)" stroke-width="4.2" stroke-linecap="round" opacity="0.82"/>
+<rect x="64" y="48" width="246" height="30" rx="15" fill="#0ea5e9" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.36"/>
+<circle cx="82" cy="63" r="3.2" fill="#7dd3fc"/>
+<text x="94" y="67.2" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.9" fill="#7dd3fc">BIOINFORMATICS ANALYST</text>
+<text x="62" y="150" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="70" font-weight="800" letter-spacing="-1.5" fill="url(#nameGrad)">xiaoyang</text>
+<text x="66" y="193" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#bae6fd">16S rRNA · RNA-seq · Microbiome</text>
+<text x="66" y="226" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15.5" fill="#94a3b8">From raw reads to reproducible biological insight.</text>
+<text x="66" y="272" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" fill="#64748b">github.com/xiaoyang-geek</text>
+<rect x="0" y="297" width="1280" height="3" fill="url(#accent)" opacity="0.85"/>
+</svg>
